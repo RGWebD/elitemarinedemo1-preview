@@ -218,4 +218,4 @@ FAQ=[('What does Elite Marine Construction of NEFL build?','Custom docks, seawal
 
 # gallery groups
 CATS=[('all','All'),('docks','Docks'),('boathouse','Boathouses'),('lifts','Lifts & gangways'),('shoreline','Shoreline'),('decks','Decks & stairs'),('inprogress','In progress')]
-WAYPOINTS=[('hero-dusk',' 18'),('redroof','042'),('covered-lift','096'),('lakefront-bh','135'),('gangway','204'),('dock-bh','251'),('lake-dock','317')]
+WAYPOINTS=[('hero-dusk',' 18'),('covered-lift','096'),('lakefront-bh','135'),('gangway','204'),('dock-bh','251'),('lake-dock','317')]
